@@ -1,10 +1,10 @@
-* Login Page
--Username
--Password
--Login Button
+## Login Page
+- Username
+- Password
+- Login Button
 - User Database
 
-* Container
+## Container
 - Name
 - Parent
 - Photo(s)
@@ -12,7 +12,7 @@
 - Modification Date
 - Status
 
-* Object
+## Object
 - Name
 - Parent
 - Photo(s)
@@ -21,5 +21,5 @@
 - Type
 - Status
 
-* List View
+## List View
 - List Containers and Objects

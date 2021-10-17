@@ -11,15 +11,17 @@
 - Creation Date
 - Modification Date
 - Status
+- Path
 
-## Object
+## Item
 - Name
 - Parent
 - Photo(s)
 - Creation Date
 - Modification Date
-- Type
+- Tag
 - Status
+- Path
 
 ## List View
 - List Containers and Objects
